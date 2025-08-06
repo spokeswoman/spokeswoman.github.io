@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hacked by @ybos</title>
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      background-color: #0a0014;
+      font-family: 'VT323', monospace;
+      color: #00ffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Background Layers */
+    .background {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('https://i.postimg.cc/HnqnzQwt/b20f1fdcd88ddf852afd87e0cac4cbde.jpg') no-repeat center center;
+      background-size: cover;
+      opacity: 0.2;
+      z-index: 0;
+    }
+
+    .overlay1 {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('https://i.postimg.cc/t4H7VNCq/Cs-Jo-Lk-AWc-AA5k-Eg.png') no-repeat center center;
+      background-size: cover;
+      opacity: 0.15;
+      z-index: 1;
+    }
+
+    .overlay2 {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('https://i.postimg.cc/rmpDwyy5/c5540647393655-Y3-Jvc-Cwx-MDA5-LDc5-MCwx-ODcs-MA.png') no-repeat center center;
+      background-size: cover;
+      opacity: 0.15;
+      z-index: 2;
+    }
+
+    .content {
+      text-align: center;
+      z-index: 3;
+    }
+
+    h1 {
+      font-family: 'Press Start 2P', monospace;
+      font-size: 2.5rem;
+      color: #ff00ff;
+      text-shadow: 2px 2px #000;
+      margin-bottom: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .date {
+      font-size: 1.5rem;
+      color: #00ffff;
+      text-shadow: 1px 1px #000;
+      margin-bottom: 30px;
+    }
+
+    .fbi-logo {
+      width: 200px;
+      animation: pulse 2s infinite;
+      filter: drop-shadow(0 0 10px #ff0000);
+    }
+
+    /* New bottom right social handles */
+    .social-handles {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      color: #00ffff;
+      font-family: 'VT323', monospace;
+      font-size: 1.3rem;
+      text-align: right;
+      text-shadow: 0 0 8px #00ffff;
+      animation: glow 3s infinite ease-in-out;
+      z-index: 5;
+      user-select: none;
+      line-height: 1.4;
+      white-space: nowrap;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+
+    @keyframes glow {
+      0%, 100% {
+        opacity: 0.9;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 1;
+        transform: scale(1.05);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background layers -->
+  <div class="background"></div>
+  <div class="overlay1"></div>
+  <div class="overlay2"></div>
+
+  <!-- Main Content -->
+  <div class="content">
+    <h1>
+      HACKED BY @YBOS
+    </h1>
+    <div class="date">August 2025</div>
+    <img class="fbi-logo" src="https://i.postimg.cc/HWR2cncY/FBISeal.png" alt="FBI Seal" />
+  </div>
+
+  <!-- Social Handles Bottom Right -->
+  <div class="social-handles">
+    Instagram: @ybos<br />
+    Snapchat: @soggier<br />
+    GitHub: @spokeswomen
+  </div>
+
+</body>
+</html>
